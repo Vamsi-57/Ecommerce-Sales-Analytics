@@ -17,21 +17,28 @@ Power BI Desktop, Power Query, DAX, CSV and star-schema modeling.
 | Average order value | 6,500.22 |
 
 ## Report pages
+
 ### Sales Overview
-![Sales Overview](screenshots/sales_overview.png)
+
+![Sales Overview](sales_overview.png)
 
 ### Product Performance Analysis
-![Product Performance](screenshots/product_analysis.png)
+
+![Product Performance](product_analysis.png)
 
 ### Customer Analysis
-![Customer Analysis](screenshots/customer_analysis.png)
+
+![Customer Analysis](customer_analysis.png)
 
 ### Product Details
-![Product Details](screenshots/product_details.png)
+
+![Product Details](product_details.png)
 
 ## Data model
+
 Sales fact table with Products, Customers and Date dimensions.
-![Star Schema](screenshots/star_schema.png)
+
+![Star Schema](star_schema.png)
 
 ## Insights
 - Home leads category revenue and profit.
