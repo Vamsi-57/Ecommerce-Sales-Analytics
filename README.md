@@ -38,19 +38,25 @@ An interactive Power BI dashboard analyzing e-commerce sales, product performanc
 
 ### 1. Sales Overview
 
-![Sales Overview](./sales_overview.png)
+![Sales Overview](https://raw.githubusercontent.com/Vamsi-57/Ecommerce-Sales-Analytics/main/sales_overview.png)
 
 ### 2. Product Performance Analysis
 
-![Product Performance](./product_analysis.png)
+![Product Performance](https://raw.githubusercontent.com/Vamsi-57/Ecommerce-Sales-Analytics/main/product_analysis.png)
 
 ### 3. Customer Analysis
 
-![Customer Analysis](./customer_analysis.png)
+![Customer Analysis](https://raw.githubusercontent.com/Vamsi-57/Ecommerce-Sales-Analytics/main/customer_analysis.png)
 
 ### 4. Product Details
 
-![Product Details](./product_details.png)
+![Product Details](https://raw.githubusercontent.com/Vamsi-57/Ecommerce-Sales-Analytics/main/product_details.png)
+
+## Data Model
+
+The dashboard uses a star schema with Sales as the fact table and Products, Customers and Date as dimension tables.
+
+![Star Schema](https://raw.githubusercontent.com/Vamsi-57/Ecommerce-Sales-Analytics/main/star_schema.png)
 
 ## Data Model
 
