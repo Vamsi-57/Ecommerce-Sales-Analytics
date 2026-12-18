@@ -1,52 +1,89 @@
 # E-Commerce Sales Analytics Dashboard
 
-Interactive Power BI portfolio project using synthetic e-commerce data from January 2024 to December 2025.
+## Project Overview
 
-## Tools
-Power BI Desktop, Power Query, DAX, CSV and star-schema modeling.
+An interactive Power BI dashboard analyzing e-commerce sales, product performance, customer behavior and profitability using synthetic data from January 2024 to December 2025.
 
-## Key metrics
+## Tools and Technologies
+
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- CSV Datasets
+- Star Schema Data Modeling
+
+## Key Performance Indicators
+
 | KPI | Value |
 |---|---:|
-| Revenue | 19,500,671.78 |
-| Profit | 6,213,621.78 |
-| Orders | 3,000 |
-| Units sold | 8,970 |
-| Profit margin | 31.86% |
-| Active customers | 200 |
-| Average order value | 6,500.22 |
+| Total Revenue | 19,500,671.78 |
+| Total Profit | 6,213,621.78 |
+| Total Orders | 3,000 |
+| Units Sold | 8,970 |
+| Profit Margin | 31.86% |
+| Active Customers | 200 |
+| Average Order Value | 6,500.22 |
 
-## Report pages
+## Dashboard Features
 
-### Sales Overview
+- Interactive KPI cards
+- Date, region and category slicers
+- Monthly sales and profit analysis
+- Product performance analysis
+- Top 10 customers by revenue
+- Product-level drill-through
+- Star schema data modeling
 
-![Sales Overview](sales_overview.png)
+## Dashboard Screenshots
 
-### Product Performance Analysis
+### 1. Sales Overview
 
-![Product Performance](product_analysis.png)
+![Sales Overview](./sales_overview.png)
 
-### Customer Analysis
+### 2. Product Performance Analysis
 
-![Customer Analysis](customer_analysis.png)
+![Product Performance](./product_analysis.png)
 
-### Product Details
+### 3. Customer Analysis
 
-![Product Details](product_details.png)
+![Customer Analysis](./customer_analysis.png)
 
-## Data model
+### 4. Product Details
 
-Sales fact table with Products, Customers and Date dimensions.
+![Product Details](./product_details.png)
 
-![Star Schema](star_schema.png)
+## Data Model
 
-## Insights
-- Home leads category revenue and profit.
-- South leads regional revenue, closely followed by West.
-- Product drill-through supports detailed revenue, profit and customer analysis.
+The dashboard uses a star schema with Sales as the fact table and Products, Customers and Date as dimension tables.
 
-## How to use
-Download the PBIX and open it in Power BI Desktop. If refreshing, update the CSV source paths to the local data folder. The data folder contains the original synthetic datasets. DAX_Measures.txt contains reference formulas from the starter project; actual report formulas may differ.
+![Star Schema](./star_schema.png)
+
+## Key Business Insights
+
+- Home is the leading category in revenue and profit.
+- South generates the highest regional revenue, closely followed by West.
+- The overall profit margin is 31.86%.
+- The business has 200 active customers and 3,000 orders.
+- Product drill-through enables detailed revenue, profit and customer analysis.
+
+## How to Run
+
+1. Download Ecommerce_Sales_Dashboard.pbix.
+2. Install Microsoft Power BI Desktop.
+3. Open the PBIX file.
+4. Update CSV source paths if refreshing the dataset.
+5. Explore the interactive dashboard.
+
+## Dataset
+
+Synthetic e-commerce data used for educational and portfolio purposes.
+
+## DAX Measures
+
+DAX_Measures.txt contains reference formulas from the starter project. Actual report formulas may differ.
 
 ## Author
+
 Vamsi Krishna Edupuganti
+
+B.Tech - Computer Science and Engineering
